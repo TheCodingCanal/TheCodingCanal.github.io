@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Jesse Dahir-Kanehl &middot; Software Architect &amp; Lead Engineer</title><meta name="description" content="Jesse Dahir-Kanehl, Software Architect and Lead Engineer in La Crosse, WI. Founder of OEE IntelliSuite."><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#16181d;--ink:#23272c;--mut:#5c646d;--amber:#e08a1e;--amber2:#b96f12;--rule:#e6e8ec;--page:#eef0f3;--card:#fff}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;padding:0 14px}
+.wrap{max-width:880px;margin:34px auto;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 8px 44px rgba(20,24,30,.13)}
+.banner{background:var(--bg);color:#eef1f4;padding:42px 46px 34px;position:relative;overflow:hidden}
+.banner::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;background:radial-gradient(circle,#262b32 0%,transparent 70%);opacity:.7}
+.banner .in{position:relative;z-index:1}
+.name{font-size:2.6rem;font-weight:800;letter-spacing:.3px;line-height:1.04}
+.name span{color:var(--amber)}
+.role{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:1.05rem;color:#c3c9d0;margin-top:9px}
+.loc{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;color:#8b929b;margin-top:10px;letter-spacing:.3px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:.92rem;font-weight:600;padding:10px 18px;border-radius:9px;transition:transform .12s ease,filter .12s ease,background .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.pri{background:var(--amber);color:#16181d}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.sec{background:rgba(255,255,255,.08);color:#eef1f4;border:1px solid rgba(255,255,255,.2)}
+.btn.sec:hover{background:rgba(255,255,255,.15)}
+.content{padding:36px 46px 18px}
+section{margin-bottom:30px}
+h2{font-size:.95rem;text-transform:uppercase;letter-spacing:1.6px;color:var(--bg);font-weight:800;display:flex;align-items:center;gap:11px;margin-bottom:16px}
+h2::before{content:"";width:13px;height:13px;background:var(--amber);border-radius:3px;flex:none}
+h2::after{content:"";flex:1;height:2px;background:var(--rule)}
+.sum{font-size:1rem;line-height:1.72;color:#33383e}
+.scat{font-family:ui-monospace,Consolas,monospace;font-size:.78rem;font-weight:700;color:var(--amber2);margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:15px}
+.tag{border:1px solid var(--amber);color:var(--amber2);background:#fdf6ec;border-radius:6px;padding:4px 11px;font-size:.82rem;font-weight:500;line-height:1.4}
+.sline{font-size:.95rem;line-height:1.66;margin-bottom:8px;color:#3a4047}
+.sline:last-child{margin-bottom:0}
+.slab{font-family:ui-monospace,Consolas,monospace;font-size:.8rem;font-weight:700;color:var(--amber2)}
+.job{position:relative;padding:2px 0 4px 20px;margin-bottom:22px;border-left:3px solid var(--amber)}
+.job:last-child{margin-bottom:0}
+.jh{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.jc{font-weight:800;font-size:1.08rem;color:var(--bg)}
+.jt{color:#4a525a;font-weight:600}
+.jm{font-family:ui-monospace,Consolas,monospace;font-size:.82rem;color:var(--mut);white-space:nowrap}
+.jsub{font-style:italic;color:var(--mut);font-size:.92rem;margin:5px 0 6px}
+.bullets{list-style:none;margin:10px 0 0}
+.bullets li{position:relative;padding-left:18px;margin-bottom:7px;color:#3a4047;font-size:.96rem;line-height:1.56}
+.bullets li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--amber);border-radius:50%}
+.bullets li strong{color:var(--bg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:7px 30px}
+.two div{font-size:.95rem;color:#3a4047}
+.edu-line{font-size:.95rem;color:#3a4047;margin-bottom:7px}
+.edu-line b{color:var(--bg)}
+.beyond{font-size:.96rem;line-height:1.68;color:#3a4047}
+.foot{padding:22px 46px 30px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:var(--mut);font-size:.85rem}
+.foot a{color:var(--amber2);text-decoration:none;font-weight:600}
+@media (max-width:680px){
+  body{padding:0}
+  .wrap{margin:0;border-radius:0;box-shadow:none}
+  .banner{padding:30px 22px 26px}
+  .name{font-size:2rem}
+  .content{padding:26px 22px 10px}
+  .foot{padding:18px 22px 26px}
+  .jm{white-space:normal}
+  section{margin-bottom:24px}
+  .two{grid-template-columns:1fr}
+}
+</style></head><body><div class="wrap">
+  <header class="banner"><div class="in">
+    <div class="name">Jesse <span>Dahir-Kanehl</span></div>
+    <div class="role">Software Architect &amp; Lead Engineer</div>
+    <div class="loc">La Crosse, WI</div>
+    <div class="btns">
+      <a class="btn pri" href="jesse-dahir-kanehl-resume.pdf">Download PDF</a>
+      <a class="btn sec" href="mailto:info@oeeintellisuite.com">Email</a>
+      <a class="btn sec" href="https://www.linkedin.com/in/thecodingcanal" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div></header>
+  <main class="content">
+    <section><h2>Summary</h2><p class="sum">Software architect and lead engineer with more than a decade designing and shipping production systems end to end. I like owning the whole stack: event-driven data pipelines, real-time services, full-stack web apps, and the infrastructure and CI/CD that deliver them, on-premises and in the cloud. I work across TypeScript and Node, C# and .NET, and Python, and reach for the right tool rather than the familiar one. As founder and architect of OEE IntelliSuite I built a manufacturing-intelligence platform from device to dashboard: machine data pulled from IoT devices with APIs into a PostgreSQL hot store, replicated to a Turborepo monorepo of React and Next.js apps in real time, archived in a compressed TimescaleDB store for history, and published over MQTT to other systems, all deployed and observed across customer sites. I care about systems that are tested, observable, and maintainable, and that hold up once they are running in production.</p></section>
+    <section><h2>Skills</h2><div class="scat">Stack</div><div class="tags"><span class="tag">TypeScript</span><span class="tag">React / Next.js</span><span class="tag">Node</span><span class="tag">C# / .NET</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">TimescaleDB</span><span class="tag">SQL Server</span><span class="tag">Redis</span><span class="tag">Kafka</span><span class="tag">MQTT</span><span class="tag">Docker</span><span class="tag">Tailwind</span><span class="tag">GitLab CI</span><span class="tag">OpenTelemetry</span></div><div class="sline"><span class="slab">Cloud &amp; Platforms</span> &middot; Azure and AWS (VMs, object storage, container registries, containers) &middot; Linux &middot; Windows Server &middot; Terraform / Packer / Ansible &middot; GitLab CI / Azure DevOps</div><div class="sline"><span class="slab">Architecture</span> &middot; event-driven &amp; streaming systems &middot; real-time data sync &middot; n-tier &amp; service-oriented design &middot; time-series &amp; analytics platforms &middot; API design &middot; monorepos (Turborepo) &middot; on-premises &amp; cloud deployment</div><div class="sline"><span class="slab">Data &amp; Observability</span> &middot; Prisma &middot; Drizzle &middot; Apache NiFi &middot; Power BI / Tableau / Superset &middot; Vault &middot; Grafana / Prometheus</div><div class="sline"><span class="slab">Testing &amp; Quality</span> &middot; unit &middot; module &middot; integration &middot; regression &middot; smoke &middot; performance &middot; end-to-end (Playwright) &middot; TDD &amp; BDD</div><div class="sline"><span class="slab">AI</span> &middot; LLMs, RAG &amp; vector search &middot; agents (Claude, OpenAI Codex) &middot; prompt &amp; instruction design &middot; natural-language-to-SQL &middot; model evaluation &middot; engineering guardrails &middot; GitHub Copilot</div></section>
+    <section><h2>Experience</h2><div class="job"><div class="jh"><span><span class="jc">OEE IntelliSuite</span> &middot; <span class="jt">Founder, Software Architect &amp; Lead Engineer</span></span><span class="jm">La Crosse, WI &middot; 2022 &ndash; Present</span></div><div class="jsub">Designed and built a manufacturing-intelligence platform end to end, as sole architect and engineer.</div><ul class="bullets"><li>Ship a suite of apps from one <strong>Turborepo monorepo</strong> (TypeScript, React, Next.js) for real-time monitoring, configuration, and operations, kept live on operators' screens with Zero (Rocicorp) real-time sync over a PostgreSQL hot store.</li><li>Built the <strong>Sync Bridge</strong> ingestion service: it pulls machine data from IoT devices with APIs into PostgreSQL on per-device cycles with connection pooling and jitter, then publishes device state over MQTT to other systems.</li><li>Designed a <strong>hot / cold data architecture</strong>: a rolling 180-day hot store in PostgreSQL plus a compressed TimescaleDB historical archive, with nightly ETL workflows (Hatchet) moving and pruning data between them.</li><li>Wrote the <strong>C# / .NET device-side services</strong>: a device-API client I published to NuGet, data converters, and an OPC-UA integration, shipped as Windows services.</li><li>Drove a <strong>CI/CD modernization</strong> from Azure DevOps to GitLab CI: self-hosted runners, protected releases, affected-package builds, format / lint / type / test gates, layered end-to-end and smoke-test tiers, and deploy notifications.</li><li>Run the platform on <strong>Azure and AWS</strong> (VMs, object storage, container registries, containers) and on-premises Windows Server and Linux, containerized with Docker, provisioned with Terraform, and instrumented with OpenTelemetry to a self-hosted Grafana / Loki / Tempo / Prometheus stack.</li><li>Build custom reports and dashboards in <strong>Power BI, Tableau, and Apache Superset</strong>, and give non-developers low-code data control with <strong>Apache NiFi</strong>.</li><li>Added an in-product <strong>natural-language-to-SQL assistant</strong> (OpenAI Codex), guarded so its generated queries are safe to run against production data.</li><li>Set the <strong>technical direction</strong> across contractors and contributors: architecture, review standards, migration plans, implementation guardrails, and acceptance criteria.</li><li>Deliver enterprise-grade capability at a fraction of the cost, and work directly with the operators and managers who run it.</li></ul></div><div class="job"><div class="jh"><span><span class="jc">Kanehl Consulting</span> &middot; <span class="jt">Owner &amp; Software Consultant</span></span><span class="jm">La Crosse, WI &middot; 2022 &ndash; Present</span></div><ul class="bullets"><li>Lead architect for a client's reporting platform: a streamlined n-tier ASP.NET MVC and API application with REST integration to third-party IoT boards and Power BI reporting.</li><li>Delivered a Behavior-Driven (BDD) C# integration with the Constant Contact API, with CI/CD through Azure DevOps.</li><li>Built a custom chatbot for a client on the OpenAI API.</li></ul></div><div class="job"><div class="jh"><span><span class="jc">Rural Sourcing Inc</span> &middot; <span class="jt">Senior .NET / Azure Consultant</span></span><span class="jm">Madison, WI &middot; 2021 &ndash; 2022</span></div><ul class="bullets"><li>Built custom .NET solutions on Azure (Functions, Web Apps) integrating Dynamics 365, Azure Synapse, and SQL Server, with full automated test coverage.</li><li>Migrated a client off a deprecated platform onto custom Power Apps, <strong>cutting service-account load by 1 million calls</strong>.</li><li>Used TDD to build a .NET 6 API on Azure, and led the team's move from TFS to Git and Azure DevOps, with its first CI/CD pipelines and automated releases.</li></ul></div><div class="job"><div class="jh"><span><span class="jc">Inland Packaging</span> &middot; <span class="jt">Senior .NET Developer</span></span><span class="jm">La Crosse, WI &middot; 2014 &ndash; 2021, 2022 &ndash; 2024</span></div><ul class="bullets"><li>Architected a Training and Compensation Management system across multiple departments, maintaining safety compliance and a full audit history.</li><li>Built a Product Verification application that <strong>saved the company $175K</strong>, learning WPF in weeks to ship the prototype.</li><li>Replaced a legacy shop-floor system with a modern REST API (<strong>cut support tickets 85%</strong>) and migrated a customer-portal database to Azure SQL (<strong>cut monthly costs 50%</strong>).</li><li>Guided workflow and BI tooling selection and built the reporting (SSRS, Qlik Sense).</li></ul></div><div class="job"><div class="jh"><span><span class="jc">Microsoft</span> &middot; <span class="jt">Microsoft Student Partner</span></span><span class="jm">La Crosse, WI &middot; 2016 &ndash; 2017</span></div><ul class="bullets"><li>Ran campus workshops introducing students to Microsoft technologies.</li></ul></div></section>
+    <section><h2>Tech Evangelism</h2><div class="job"><div class="jh"><span><span class="jc">La Crosse Area Software Developers</span> &middot; <span class="jt">Member &amp; Presenter</span></span><span class="jm">2020 &ndash; Present</span></div><ul class="bullets"><li>Regularly present technical sessions to the local developer community, on topics including infrastructure and CI/CD for small businesses, Azure DevOps, managing teams of junior developers, and 3D printing.</li></ul></div><div class="job"><div class="jh"><span><span class="jc">That Conference</span> &middot; <span class="jt">Speaker</span></span><span class="jm">2021</span></div><ul class="bullets"><li>Presented two sessions: &ldquo;Programming for Kids with Minecraft and Java&rdquo; and &ldquo;IoT All the Things with Home Assistant.&rdquo;</li></ul></div><div class="job"><div class="jh"><span><span class="jc">The Coding Canal</span> &middot; <span class="jt">Creator &amp; Host</span></span><span class="jm">2022</span></div><ul class="bullets"><li>Interviewed Microsoft experts on Azure and developer tooling, and shared how I use these tools.</li></ul></div></section>
+    <section><h2>Certifications</h2><div class="two"><div>Microsoft Certified: <strong>Azure Developer Associate</strong> (2022)</div><div>Microsoft Certified: <strong>Azure Fundamentals</strong> (2022)</div><div>AWS Certified: <strong>Cloud Practitioner</strong> (2022)</div></div></section>
+    <section><h2>Education</h2><div class="edu-line"><b>University of Wisconsin&ndash;La Crosse</b> &middot; B.S. Computer Science &middot; 3.95 GPA, Dean&rsquo;s List</div><div class="edu-line"><b>University of Wisconsin&ndash;Madison</b> &middot; B.S. &amp; M.S. Horticulture &middot; 3.85 GPA, Dean&rsquo;s Honor List</div></section>
+    <section><h2>Beyond Work</h2><p class="beyond">A lifelong learner and tinkerer: home lab, 3D printing, and home automation with Home Assistant; an avid podcast listener (.NET Rocks, Syntax, The Changelog, Security This Week, Linux Unplugged); and, off-screen, brewing beer and wine, rock climbing, and growing orchids in a small greenhouse.</p></section>
+  </main>
+  <footer class="foot">
+    <span>Jesse Dahir-Kanehl &middot; Software Architect &amp; Lead Engineer</span>
+    <a href="jesse-dahir-kanehl-resume.pdf">Download PDF &rarr;</a>
+  </footer>
+</div></body></html>
